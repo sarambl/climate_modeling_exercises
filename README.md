@@ -1,4 +1,4 @@
-# climate_modeling_exercises
+# Block III: Lab and Case III
 
 This is an exercise set used and developed at Stockholm University based on using two fairly simple Energy Balance Models plus analysing CMIP6 models. 
 
