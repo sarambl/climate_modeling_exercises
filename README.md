@@ -4,19 +4,19 @@ This is an exercise set used and developed at Stockholm University based on usin
 
 Please download this folder and follow the numbering.
 ## Python and jupyter:
-- You should already have python installed with the correct packages. If not, you can check the notebook [x_python_instructions.ipynb](x_python_instructions.ipynb).
+- You should already have Python set up from earlier in the course. The packages you need are listed in [env-earth-analytics-python.yml](env-earth-analytics-python.yml).
 
 ## LAB-III
 - Read the introduction to the exercise set in [01_Introduction_EBM-lab.pdf](01_Introduction_EBM-lab.pdf).
 - You will then find the exercises in the notebooks [02_LAB-III.ipynb](02_LAB-III.ipynb)
 
 ## Case-III
-- You will then find the exercises in the notebooks [03_Case-III.ipynb](03_Case-III.ipynb)
-### Hand in format Case-III:
-- Please hand in the exercise in one document.
-- Please start a new notebook and copy the code you need from [03_Case-III.ipynb](03_Case-III.ipynb) into it (alternatively delete all excess text in the original notebook). 
-- You may then hand in the notebook, including your code, the plots and your text. Please make it easy to read. 
-- Possible formats: pdf, html, ipynb, word
+- New to CMIP6 or xarray? Start with [03_intro_case-III_CMIP_and_xarray.ipynb](03_intro_case-III_CMIP_and_xarray.ipynb).
+- The exercise is in [04_Case-III_PartB_CMIP6.ipynb](04_Case-III_PartB_CMIP6.ipynb).
+### Case-III presentation:
+- Case III will be evaluated as a presentation.
+- You will work in pairs, but will be evaluated separately, so you will have to split your presentation.
+- You should present no more than 4 figures (2 each). 
 
 
 ## Download like this: 

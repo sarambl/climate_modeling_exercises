@@ -1,21 +1,12 @@
 name: earth-analytics-python
 channels:
   - conda-forge
-  - defaults
 dependencies:
-  # Core scientific python
   - numpy
-  - scipy
-  - pandas
-  # Plotting
+  - pandas>=2.2     # needed for resample(time="YE")
   - matplotlib
-  #- seaborn
-  # Spatial packages
-  - netcdf4
-  - nc-time-axis
-# specific for this project
   - xarray
-  - cartopy
-  # Jupyter Environment
+  - netcdf4         # reads .nc files (also installs cftime)
+  - dask            # needed by cmip_tools.open_cmip
+  - cartopy         # maps
   - jupyterlab
-  - jupyter

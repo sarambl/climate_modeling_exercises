@@ -6,3 +6,8 @@
 /Data/CMIP.NCC.NorESM2-LM.historical.Amon.gn.nc
 /Data/HadCRUT.5.0.1.0.analysis.anomalies.ensemble_mean.nc
 *checkpoint.ipynb
+!Data/HadCRUT.5.0.2.0.analysis.summary_series.global.annual.nc
+*.part
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/
